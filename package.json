@@ -16,7 +16,7 @@
     "db:reset": "tsx scripts/db-setup.ts --reset"
   },
   "dependencies": {
-    "@xyflow/react": "^12.12.0",
+    "@xyflow/react": "^13.1.0",
     "better-sqlite3": "^12.11.1",
     "class-variance-authority": "^0.7.1",
     "cn": "^0.4.0",
@@ -29,7 +29,7 @@
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-leaflet": "^5.0.0",
-    "recharts": "^3.10.1",
+    "recharts": "^3.11.3",
     "server-only": "^0.0.1",
     "shadcn": "^4.22.0",
     "sonner": "^2.0.8",
@@ -38,7 +38,7 @@
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
     "@types/better-sqlite3": "^9.6.0",
-    "@types/leaflet": "^1.9.22",
+    "@types/leaflet": "^1.9.23",
     "@types/node": "^26.6.3",
     "@types/react": "^19",
     "@types/react-dom": "^19",
